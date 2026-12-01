@@ -1,0 +1,6 @@
+{
+  "appId": "com.siotorg.app",
+  "appName": "SioТорг",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
