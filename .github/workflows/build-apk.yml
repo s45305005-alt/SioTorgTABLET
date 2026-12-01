@@ -8,6 +8,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Arrange files
+        run: |
+          mkdir -p www android-src scripts
+          mv index.html style.css app.js store.js print.js qrcode.js logo.png www/
+          mv MainActivity.java ShareToAppPlugin.java android-src/
+          mv prepare_android.py scripts/
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
       - uses: actions/setup-java@v4
